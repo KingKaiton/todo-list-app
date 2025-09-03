@@ -1,0 +1,20 @@
+# Requirements for To-Do List Application
+
+# Core Python packages (included with standard Python installation)
+# - tkinter (GUI interface)
+# - sqlite3 (database storage)
+# - json (JSON storage)
+# - datetime (timestamp handling)
+# - typing (type hints)
+
+# Web interface dependencies
+flask==2.3.3
+flask-cors==4.0.0
+
+# Optional: For enhanced CLI experience
+# colorama==0.4.6  # Cross-platform colored terminal text
+
+# Development dependencies (optional)
+# pytest==7.4.2  # For unit testing
+# black==23.9.1   # Code formatting
+# pylint==2.17.5  # Code linting
